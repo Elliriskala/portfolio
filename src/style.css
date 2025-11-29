@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+    --dark: #2a2f33;
+    --mantle: #8c9491;
+    --manatee: #8c8c9c;
+    --nomand: #f0efec;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--nomand);
+}
+
