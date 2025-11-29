@@ -4,27 +4,27 @@ export default function App() {
   const works = [
     {
       title: "Three.js Basics",
-      img: "/images/week1.png",
+      img: "./images/week1.png",
       link: "https://users.metropolia.fi/~ellinor/XR/week1/",
     },
     {
       title: "Three.js + Models",
-      img: "/images/week2.png",
+      img: "./images/week2.png",
       link: "https://users.metropolia.fi/~ellinor/XR/week2/",
     },
     {
       title: "Three.js + Grabbing",
-      img: "/images/week3.png",
+      img: "./images/week3.png",
       link: "https://users.metropolia.fi/~ellinor/XR/week3/",
     },
     {
       title: "Three.js Physics + Teleport",
-      img: "/images/week4-5.png",
+      img: "./images/week4-5.png",
       link: "https://users.metropolia.fi/~ellinor/XR/week4-5/",
     },
     {
       title: "Modelviewer",
-      img: "/images/week6.png",
+      img: "./images/week6.png",
       link: "https://users.metropolia.fi/~ellinor/XR/week6/model3/",
     },
   ];
@@ -64,7 +64,7 @@ export default function App() {
       <section className="mt-16 flex flex-col items-center">
         <h2 className="text-3xl font-bold my-4">Blender 3D malli</h2>
         <img
-          src="/images/snowman.png"
+          src="./images/snowman.png"
           className="w-150 h-150 object-cover rounded-2xl shadow-2xl my-4"
         />
       </section>
