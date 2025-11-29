@@ -4,5 +4,10 @@ import tailwindcss from "@tailwindcss/vite";
 
 // https://vite.dev/config/
 export default defineConfig({
+  root: "",
+  build: {
+    outDir: "./dist",
+  },
+  base: "./",
   plugins: [react(), tailwindcss()],
 });
